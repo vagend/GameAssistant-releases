@@ -1,28 +1,51 @@
-# Game Assistant downloads
+# Game Assistant
 
-Ready-to-run apps for **Game Assistant**: a small server you start on a PC or
-Mac on game night, so every phone, tablet and computer on your home Wi-Fi can
-use your board-game helpers (dice, card decks, turns and timers) in a browser.
+Free party and card games for your home. One computer runs Game Assistant, and
+everyone plays on their own phone or tablet over your Wi-Fi. No accounts, no
+ads, no internet needed while you play.
 
-**[Download the latest version](https://github.com/vagend/GameAssistant-releases/releases/latest)**
+**Games:** Bingo (with a caller), Clue Rush (team word guessing), Hearts, Spades,
+Bridge, Gin Rummy, Texas Hold'em, Blackjack, Dominoes, Reversi, Broadside
+(battleships) and Sudoku. The computer fills any empty seats.
 
-| Computer | File |
-| --- | --- |
-| Windows | `GameAssistant-<version>-windows.exe` |
-| Mac with Apple Silicon (M1 or newer) | `GameAssistant-<version>-mac-apple-silicon.zip` |
-| Mac with an Intel processor | `GameAssistant-<version>-mac-intel.zip` |
+## Get started in 3 steps
 
-Open the app; a small window shows the address to type on your iPad, iPhone or
-other computers. Close the window to stop it. Your games are kept in your own
-folder, so updating the app never erases them. The app tells you when a newer
-version is available here.
+**1. Install it on one computer** (Windows or a Mac with Apple Silicon)
 
-**First run on Windows:** if SmartScreen says "Windows protected your PC", click
-*More info* → *Run anyway*. When the firewall asks, allow **private networks**.
+[**Download Game Assistant**](https://github.com/vagend/GameAssistant-releases/releases/latest),
+then scroll down to *Assets* and pick:
 
-**First run on a Mac:** unzip, drag *Game Assistant* to Applications and open it.
-If macOS says it can't check the app, open *System Settings → Privacy & Security*
-and click *Open Anyway*.
+- **Windows:** `GameAssistant-…-windows-setup.exe`
+- **Mac:** `GameAssistant-…-mac-apple-silicon.pkg`
 
-This repository only holds the releases; they are built and published
-automatically.
+Double-click the file and follow the steps.
+
+- *Windows says "Windows protected your PC"?* Click **More info**, then **Run anyway**.
+  When the firewall asks, tick **Private networks** and click **Allow**.
+- *Mac says it can't check the installer?* Click **Done**, open
+  **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
+
+**2. Open Game Assistant.** A small window shows a QR code.
+
+**3. Everyone scans the code** with their phone's camera. That's it. Phones must
+be on the same Wi-Fi as the computer.
+
+## Playing
+
+- **Start a game** from any phone, or from the computer. Others join by scanning
+  the code on the screen.
+- **New to a game?** Tap **🎓 Learn** next to it for a short guided practice.
+- **Got a smart TV?** Open the TV address shown in the Game Assistant window in
+  the TV's web browser, so everyone can watch the board, the clock and the score.
+- **Guests can join your Wi-Fi** by scanning a code too: set it up on the
+  computer's home page ("Wi-Fi code").
+
+## Good to know
+
+- Keep the computer on and Game Assistant open while you play. Close it when
+  you're done; games in progress are saved.
+- It updates itself: when a new version is out, click **Install update**.
+- **A phone can't connect?** Check it's on the same Wi-Fi (not a guest network),
+  and that Windows allowed Game Assistant on **private networks**.
+- To uninstall: Windows **Settings → Apps**; on a Mac, drag Game Assistant from
+  Applications to the Trash.
