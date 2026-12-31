@@ -1,3 +1,3 @@
-# Game Assistant 1.0.86
+# Game Assistant 1.0.87
 
 The newest version. Download it from the Releases page.
